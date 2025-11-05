@@ -74,7 +74,6 @@ choco install vscode -y --no-progress
 choco install nodejs -y --no-progress
 choco install dotnet-8.0-sdk -y --no-progress
 choco install dotnet-9.0-sdk -y --no-progress
-choco install azure-cli -y --no-progress
 choco install azure-functions-core-tools -y --no-progress
 
 # Update Environmental Variables
